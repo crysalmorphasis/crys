@@ -16,7 +16,35 @@ body {
     place-items: center;
     display: grid;
     position: relative;
+    grid-template-rows: auto auto;
     grid-template-columns: auto auto;
+    margin: auto auto -14% auto;
+    column-gap: 50px
+}
+
+.showcon {
+    width: 75%;
+    margin: 50px 0 0 0;
+    justify-self: center;
+    justify-content: center;
+    place-items: center;
+    display: grid;
+    position: relative;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto;
+}
+.showcase {
+    border-radius: 25px;
+    background-color: #282c3b;
+    display: grid;
+    grid-template-columns: auto auto;
+    position: relative;
+    padding: 25px 25px 25px 25px;
+}
+
+.card p {
+    color: #c4d0f3;
+    font-family: 'Schoolbell';
 }
 
 .card {
@@ -33,14 +61,22 @@ body {
     text-align: center;
 }
 
+.title {
+    color: #c4d0f3;
+    font-family: 'augie';
+    text-align: center;
+    font-size: 109px;
+    display: grid;
+    grid-row: 1 / span 1
+}
+
 .t {
     color: #c4d0f3;
     font-family: 'Schoolbell';
 }
 
-#haruka {
+.pfp {
     clip-path: circle();
-    margin: 0 0 0 20%;
 }
 
 .fancy {
