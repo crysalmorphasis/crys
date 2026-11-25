@@ -1,0 +1,44 @@
+@font-face {
+    font-family: 'augie';
+    src: url('/assets/augiepixel.ttf') format('ttf');
+}
+
+body {
+    background-color: #2f3445;
+    height: auto;
+}
+
+.cardcontainer {
+    width: 75%;
+    min-height: 100vh;
+    justify-self: center;
+    justify-content: center;
+    place-items: center;
+    display: grid;
+    position: relative;
+    grid-template-columns: auto auto;
+}
+
+.card {
+    border-radius: 25px;
+    background-color: #282c3b;
+    display: grid;
+    position: relative;
+    padding: 25px 25px 25px 25px;
+}
+
+.heading {
+    color: #c4d0f3;
+    font-family: 'augie';
+    text-align: center;
+}
+
+.card p {
+    color: #c4d0f3;
+    font-family: 'Schoolbell'
+}
+
+#haruka {
+    clip-path: circle();
+    margin: 0 0 0 20%;
+}
