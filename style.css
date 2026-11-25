@@ -10,7 +10,7 @@ body {
 
 .cardcontainer {
     width: 75%;
-    min-height: 100vh;
+    min-height: 70vh;
     justify-self: center;
     justify-content: center;
     place-items: center;
@@ -18,7 +18,7 @@ body {
     position: relative;
     grid-template-rows: auto auto;
     grid-template-columns: auto auto;
-    margin: auto auto -14% auto;
+    margin: auto auto auto auto;
     column-gap: 50px
 }
 
@@ -62,7 +62,6 @@ body {
 }
 
 .title {
-    color: #c4d0f3;
     font-family: 'augie';
     text-align: center;
     font-size: 109px;
