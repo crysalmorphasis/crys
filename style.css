@@ -19,14 +19,6 @@ body {
     grid-template-columns: auto auto;
 }
 
-.pcon {
-  text-align: center
-}
-
-.palt {
-  display: inline-block
-}
-
 .card {
     border-radius: 25px;
     background-color: #282c3b;
@@ -54,4 +46,14 @@ body {
 .fancy {
   font-family: 'augie';
   color: #c4d0f3;
+}
+
+::selection {
+  background-color: #949cbb
+}
+
+.link {
+  align-self: center;
+  font-family: augie;
+  color: #8caaee;
 }
