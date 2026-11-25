@@ -1,6 +1,6 @@
 @font-face {
     font-family: 'augie';
-    src: url('/assets/augiepixel.ttf') format('ttf');
+    src: url('/assets/augiepixel.ttf')
 }
 
 body {
@@ -19,6 +19,14 @@ body {
     grid-template-columns: auto auto;
 }
 
+.pcon {
+  text-align: center
+}
+
+.palt {
+  display: inline-block
+}
+
 .card {
     border-radius: 25px;
     background-color: #282c3b;
@@ -33,12 +41,17 @@ body {
     text-align: center;
 }
 
-.card p {
+.t {
     color: #c4d0f3;
-    font-family: 'Schoolbell'
+    font-family: 'Schoolbell';
 }
 
 #haruka {
     clip-path: circle();
     margin: 0 0 0 20%;
+}
+
+.fancy {
+  font-family: 'augie';
+  color: #c4d0f3;
 }
