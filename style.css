@@ -37,7 +37,7 @@ body {
     border-radius: 25px;
     background-color: #282c3b;
     display: grid;
-    grid-template-rows: min-content min-content min-content;
+    grid-template-rows: min-content min-content;
     grid-template-columns: max-content min-content;
     column-gap: 5vh;
     position: relative;
@@ -46,13 +46,11 @@ body {
     grid-template-areas:
     "heading showimg"
     "bp showimg"
-    "showimg showimg"
 }
 
 .showimg {
-    grid-column: 2; grid-row:2; height:270px; width:475px; border-radius: 20px;
-    row-gap: -50px;
-    grid-area: showimg
+    height:270px; width:475px; border-radius: 20px;
+    grid-area: showimg;
 }
 
 .card p, .showcase p {
@@ -61,7 +59,8 @@ body {
 }
 
 .showcase p {
-    grid-area: bp
+    grid-area: bp;
+    position: absolute;
 }
 
 .showcase h1 {
@@ -87,11 +86,6 @@ body {
     text-align: center;
     font-size: 109px;
 
-}
-
-.t {
-    color: #c4d0f3;
-    font-family: 'Schoolbell';
 }
 
 .pfp {
