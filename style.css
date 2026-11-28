@@ -73,10 +73,15 @@ body {
     display: grid;
     position: relative;
     padding: 25px 25px 25px 25px;
+    width: 60vh;
+}
+
+.leftalign {
+    align-items: left;
 }
 
 .heading {
-    color: #c4d0f3;
+    color: #f9b8e3;
     font-family: 'augie';
     text-align: center;
 }
@@ -85,16 +90,17 @@ body {
     font-family: 'augie';
     text-align: center;
     font-size: 109px;
-
 }
 
 .pfp {
     clip-path: circle();
+    height: 315px;
+    width: 315px;
 }
 
 .fancy {
   font-family: 'augie';
-  color: #c4d0f3;
+  color: #e8c894;
 }
 
 ::selection {
