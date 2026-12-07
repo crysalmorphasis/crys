@@ -1,5 +1,4 @@
 𓆝⋅˚₊‧ ଳ 𓆟 ⋆.ೃ࿔*:･ 𓆞
-## wip readme
 # crys's personal website ! !
 obviously, a personal website for me (crys)! \
 comes with info about me and where 2 find me, and more importantly, cat photos
