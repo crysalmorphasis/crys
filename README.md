@@ -2,16 +2,14 @@
 ## wip readme
 # crys's personal website ! !
 obviously, a personal website for me (crys)! \
-comes with info about me + my socials, a little built-in music player, cat photos, and more!
+comes with info about me and where 2 find me, and more importantly, cat photos
 
 ## dev info
-literally just css, html, and js\
-color palette is catpuccin frappé.
+static html+css\
+made in vscode
 
 ## gallery
-
-## deploy it!
-Blah blah blah
+![img of top of website](https://cdn.hackclub.com/01a2526d-f5cc-7359-b70b-7b6508277e33/demoss.png)
 
 ## ai?
 none!

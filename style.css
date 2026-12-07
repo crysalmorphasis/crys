@@ -32,6 +32,29 @@ body {
     grid-template-columns: auto;
     grid-template-rows: auto auto;
 }
+
+.linkcon {
+    display:grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto auto auto;
+    place-items: center center;
+    place-self: center;
+    width: 100vh;
+    row-gap: 50px;
+}
+
+.linkd {
+    display: grid;
+    background-color: #282c3b;
+    border-radius: 25px;
+    font-family: augie;
+    color: #8caaee;
+    place-items: center;
+    padding: 5vh 10vh 5vh 10vh;
+    width: 250px;
+    height: 15px;
+}
+
 .showcase {
     height: 270px;
     border-radius: 25px;
@@ -88,13 +111,14 @@ body {
 
 .title {
     font-family: 'augie';
+    color:#c4d0f3;
     text-align: center;
     font-size: 109px;
 }
 
 .pfp {
     clip-path: circle();
-    height: 315px;
+    height: 405px;
     width: 315px;
 }
 
